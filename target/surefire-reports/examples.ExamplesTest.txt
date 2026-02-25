@@ -1,0 +1,76 @@
+-------------------------------------------------------------------------------
+Test set: examples.ExamplesTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 7.379 s <<< FAILURE! - in examples.ExamplesTest
+testParallel  Time elapsed: 7.351 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+status code was: 404, expected: 200, response time in milliseconds: 1128, url: https://petstore3.swagger.io/pet#, response: 
+<html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+classpath:examples/users/petstore.feature:33
+status code was: 404, expected: 200, response time in milliseconds: 1128, url: https://petstore3.swagger.io/pet#, response: 
+<html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+classpath:examples/users/petstore.feature:64
+status code was: 404, expected: 200, response time in milliseconds: 1128, url: https://petstore3.swagger.io/pet#, response: 
+<html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+classpath:examples/users/petstore.feature:64
+status code was: 404, expected: 200, response time in milliseconds: 1128, url: https://petstore3.swagger.io/pet#, response: 
+<html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+classpath:examples/users/petstore.feature:64
+js failed:
+>>>>
+01: read('classpath:req/CrearMascota.json')
+<<<<
+org.graalvm.polyglot.PolyglotException: not found: req/CrearMascota.json
+- com.intuit.karate.resource.ResourceUtils.getResource(ResourceUtils.java:118)
+- com.intuit.karate.core.ScenarioFileReader.toResource(ScenarioFileReader.java:128)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsStream(ScenarioFileReader.java:102)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsString(ScenarioFileReader.java:98)
+- com.intuit.karate.core.ScenarioFileReader.readFile(ScenarioFileReader.java:56)
+- com.intuit.karate.core.ScenarioEngine.lambda$new$0(ScenarioEngine.java:129)
+- <js>.:program(Unnamed:1)
+
+classpath:examples/users/petstore.feature:75
+js failed:
+>>>>
+01: read('classpath:req/CrearMascota.json')
+<<<<
+org.graalvm.polyglot.PolyglotException: not found: req/CrearMascota.json
+- com.intuit.karate.resource.ResourceUtils.getResource(ResourceUtils.java:118)
+- com.intuit.karate.core.ScenarioFileReader.toResource(ScenarioFileReader.java:128)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsStream(ScenarioFileReader.java:102)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsString(ScenarioFileReader.java:98)
+- com.intuit.karate.core.ScenarioFileReader.readFile(ScenarioFileReader.java:56)
+- com.intuit.karate.core.ScenarioEngine.lambda$new$0(ScenarioEngine.java:129)
+- <js>.:program(Unnamed:1)
+
+classpath:examples/users/petstore.feature:75 ==> expected: <0> but was: <6>
+	at examples.ExamplesTest.testParallel(ExamplesTest.java:15)
+
